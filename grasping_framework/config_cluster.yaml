@@ -30,10 +30,11 @@ frozen_weights: False # used for basic_CNN, CNN parameters are trainable or not
 epochs: 250
 print_interval: 1
 save_dir: ./Trained_Model
-use_random_seed: 1  #Set to 1 to use random seed. Otherwise, seed below is used for reproducibility
+use_random_seed: 0  #Set to 1 to use random seed. Otherwise, seed below is used for reproducibility
 seed: 42 #Only used if use_random_seed = 1
 skip_init_in_train: 1
 test_eval: 1
+
 
 
 
